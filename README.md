@@ -11,8 +11,7 @@ My plan is to pick a few of these research topics, learn the basic biology, and 
 - Small Python implementations
 - Results, things I found confusing, and questions to explore next
 
-I'll start small and add more as I learn. The goal is to get comfortable working with biological data and prepare for PhD research in this field.
+The goal is to get comfortable working with biological data and prepare for PhD research in this field.
 
 My related work is in [Digital Biomarkers](https://github.com/pxsa/Digital-Biomarkers).
 
-*This is my own learning project, with no affiliation with the University of Edinburgh.*
