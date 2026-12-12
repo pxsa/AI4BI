@@ -6,6 +6,5 @@ In both 24-hour windows, the highest liver reading came one sample after the hig
 
 ![Per2 readings in heart and liver](per2.png)
 
-[Open the notebook](Per2_Rhythms.ipynb). The data are included. Run it with pandas and matplotlib.
 
 Inspired by [Edinburgh’s AI4BI project list](https://ai4bi-cdt.ed.ac.uk/research/our-phd-projects), particularly Stephen Binaansim’s work on biological rhythms.
