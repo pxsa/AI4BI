@@ -16,7 +16,7 @@ I started this repository after reading about the [PhD projects at Edinburgh's A
 
 | Status | Title | Dataset|
 |---|---|---|
-| ☐ |Cancer Detection Using Gene Expression|[GSE53757](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53757)|
+| ☐ |[Kidney cancer classification](./kidney-cancer-classification/)|[GSE53757](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53757)|
 
 ## What I'll add here
 
