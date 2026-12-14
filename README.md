@@ -12,6 +12,12 @@ I started this repository after reading about the [PhD projects at Edinburgh's A
 | ☐ | [Circadian gene expression](./circadian-gene-expression/) | Does the Per2 gene reach its highest expression at the same time in the heart and liver? | [GSE54650](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE54650) | [Finding the Rhythm](https://ai4bi-cdt.ed.ac.uk/research/our-phd-projects#:~:text=Finding%20the%20rhythm) |
  
 
+## Learning Mini Projects
+
+| Status | Title | Dataset|
+|---|---|---|
+| ☐ |Cancer Detection Using Gene Expression|[GSE53757](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE53757)|
+
 ## What I'll add here
 
 - Notes on the biology and research questions
