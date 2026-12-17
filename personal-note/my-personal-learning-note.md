@@ -3,7 +3,7 @@
 Let's be ready for the interview ;)
 
 #### Gene Expression
-
+ 
 Gene expression describes how active a gene is. One way to estimate this is by measuring the amount of RNA produced from that gene.
 
 For example, the same gene may be more active in cancerous tissue than in healthy tissue.
