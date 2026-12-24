@@ -28,7 +28,12 @@ DNA stores genetic information, whereas RNA helps cells use that information.
 - **Transcription**: DNA information is copied into RNA.
 - **Translation**: Messenger RNA is used to produce proteins.
 
-> DNA tells us what genetic information a cell contains, whereas RNA helps us understand which genes are being expressed. By analysing RNA, we can identify differences in gene activity between cancerous and healthy tissues.
+> DNA tells us what genetic information a cell contains, whereas RNA helps us understand which genes are being expressed. By analyzing RNA, we can identify differences in gene activity between cancerous and healthy tissues.
+
+#### RNA Sequencing (RNA-seq)
+
+RNA-seq is a technique used to identify and measure RNA molecules in a biological sample. It helps researchers understand which genes are active and how strongly they are expressed.
+
 
 ## Machine Learning
 
