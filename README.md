@@ -1,7 +1,7 @@
 # AI for Biomedicine
 
 I started this repository after reading about the [PhD projects at Edinburgh's AI4BI CDT](https://ai4bi-cdt.ed.ac.uk/research/our-phd-projects). checkout each sub-folder for further details related to each project.
-
+ 
  
 ## Projects
 
