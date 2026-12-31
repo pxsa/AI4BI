@@ -12,7 +12,6 @@ For example, the same gene may be more active in cancerous tissue than in health
 > Why do cells with the same DNA have different functions?
 
 different cells express different sets of genes, allowing them to produce different proteins and perform different role.
-
 #### DNA vs. RNA
 
 DNA stores genetic information, whereas RNA helps cells use that information.
